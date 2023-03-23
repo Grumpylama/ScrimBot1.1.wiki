@@ -4,6 +4,9 @@ Welcome to the ScrimBot1.1 wiki!
 This is a file that contains what features the bot currently has. This project has been developed on by Grumpylama and AllSauce alongside our university studies. The project is a Discord bot that allows users of gaming communities to create and manage E-sports team of all levels! It also includes an 
 intelligent matchmaking system that allows team managers to search for matches at a set time with ease. 
 
+The bot is still under development and probably won't be running but free to join our discord server for updates and the ability to try the bot
+https://discord.gg/nTxBBETw7n 
+
 
 
 While this is a little overview I recommend taking a look at the code yourself to gain a better understanding! Happy reading!
