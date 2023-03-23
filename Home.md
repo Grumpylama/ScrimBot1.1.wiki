@@ -5,7 +5,7 @@ This is a file that contains what features the bot currently has. This project h
 intelligent matchmaking system that allows team managers to search for matches at a set time with ease. 
 
 The bot is still under development and probably won't be running but free to join our discord server for updates and the ability to try the bot
-https://discord.gg/nTxBBETw7n 
+https://discord.gg/t4BNwCdPyU
 
 
 
