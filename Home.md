@@ -42,7 +42,7 @@ By using asynchronous programming the bot is able to simultaneously have multipl
 
 ### Secure data management
 
-The bot encrypts both the discord API-token and its data using AES. This is actually the only reason we can have this repo public since otherwise our bot token would be publicly available.
+The bot encrypts both the discord API-token and its data using AES. This is actually the only reason we can have this repo public since otherwise our bot token would be publicly available. The data in the repo is not our actual data but instead example data
 
 
 ### Developed with SOLID principles in mind
