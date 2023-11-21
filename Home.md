@@ -21,16 +21,12 @@ This includes the ability to create teams, join teams, add people to teams, mana
 
 ### Dynamic matchmaking system 
 
-A matchmaking system allowing teams to matchmake and pair up against each other that considers multiple factors such as the MMR of the teams, time till desired time, team prefrences and match history. In the future we will have an Elo-system allowing making team managers jobs a lot easier.
+A matchmaking system allowing teams to matchmake and pair up against each other that considers multiple factors such as the MMR of the teams, time till desired time, team prefrences and match history. The system works by establishing a set number of configurable rules that each team pairing must adhere to. If a pairing doesn't adhere to these rule they cannot be matched. Rules include such as they cannot be too far from eachother in skill rating. They cannot have played recently and they cannot have avoided eachother. These rules get proggresively more relaxed as the play time approaches as it gets more and more important to find a match and less and less important to actually have a scrim to play at the desired time. This is also configurable.
 
 ### Seamless intergration with DSharpPlus
 
 The project uses DSharpPlus framework for integration with discord. The project extends DSharpPlus's classes in order to add functionality more specific to our use case. See Classes/DiscordUserExtensions.cs
-
-### Intelligent saving system
-
-Saving system that allows both for encrypted saving and that allows for unencrypted saving. 
-
+ 
 
 ### Spam-proof team joining, 
 
@@ -45,6 +41,10 @@ While the project doesn't perfectly follow the SOLID-principles they have been u
 ### Extensive logging using Serilog
 
 In order to ease troubleshooting during both development and deployment the entire project is developed with logging and in mind
+
+### You can host it yourself!
+
+In order to host it you will need to use your own discord bot and therefore your own data. Just create a discord bot in the discord developer portal and use the discord bot token when promted by the program. You will also need to create a Folder named "Data" in the directory where you are running the application.
 
 
 
