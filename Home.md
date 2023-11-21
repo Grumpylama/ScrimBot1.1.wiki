@@ -31,18 +31,11 @@ The project uses DSharpPlus framework for integration with discord. The project 
 
 Saving system that allows both for encrypted saving and that allows for unencrypted saving. 
 
-### Asynchronous programming
-
-By using asynchronous programming the bot is able to simultaneously have multiple conversations and handle matchmaking with a lot of teams. 
 
 ### Spam-proof team joining, 
 
    With discord IDs being public it is not a good way of adding people to teams. Famous people would be unable to use the system as they would constantly 
    get spammed by our bot to join a team. Therefore we generate a unique hash for each time someone wants to join a team in order to prevent spam.
-
-### Secure data management
-
-The bot encrypts both the discord API-token and its data using AES. This is actually the only reason we can have this repo public since otherwise our bot token would be publicly available. The data in the repo is not our actual data but instead example data
 
 
 ### Developed with SOLID principles in mind
